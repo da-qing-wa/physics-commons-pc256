@@ -1,0 +1,12 @@
+one-spin (2 particles) lowest levels: [-6.82842712 -4.82842712 -4.82842712 -4.82842712]
+U=0: lowest Sz=0 (2 up, 2 down) levels: [-13.65685425 -11.65685425 -11.65685425 -11.65685425 -11.65685425
+ -11.65685425]
+U=1: lowest Sz=0 (2 up, 2 down) levels: [-13.43527854 -11.54745893 -11.49252667 -11.44031788 -11.43471731
+ -11.38263665]
+free check: 2 * (2 * (-2 - sqrt2)) = -13.65685424949238
+E0(U=1) = -13.435278540182075, gap to second level = 1.887820, residual = 3.07e-14
+wrote submission/trial.json max |amplitude| bits: 95
+
+real	2m8.190s
+user	4m44.748s
+sys	0m1.760s

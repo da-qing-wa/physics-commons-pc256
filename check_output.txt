@@ -1,0 +1,8 @@
+$ python3 -I check.py submission    # submission/trial.json
+{"valid": true, "level": "A", "milestone": "L3", "score": 1, "objective": 1, "improves_record": true, "units_per_nat": 1000000000, "enclosures": {"2x1": {"interacting": [1349998260, 1349998261], "free": [1350867183, 1350867184], "difference": [-868923, -868922], "interacting_vs_free": "lower"}, "2x2": {"interacting": [1888901553, 1888901554], "free": [1888566314, 1888566315], "difference": [335238, 335239], "interacting_vs_free": "higher"}}, "message": "certified both Hubbard ground-state entropy differences"}
+
+$ python3 -I check.py baseline      # {"trial":"free"} (record construction)
+{"valid": true, "level": "A", "milestone": "L2", "score": 3664107992, "objective": 3664107992, "improves_record": false, "units_per_nat": 1000000000, "enclosures": {"2x1": {"interacting": [64552908, 2637181458], "free": [1350867183, 1350867184], "difference": [-1286314275, 1286314275], "interacting_vs_free": "undetermined"}, "2x2": {"interacting": [56512319, 3720620311], "free": [1888566314, 1888566315], "difference": [-1832053996, 1832053996], "interacting_vs_free": "undetermined"}}, "message": "certified both Hubbard ground-state entropy differences"}
+
+# checker: tests/verifier/check.py of OpenPhysics-Bench/physics-commons-tasks tasks/PC-000256, sha256 aa7cc46fd177ae91312dc80124dfbf25526c28102001758113640b035913f8ca
+# submission/trial.json sha256 75fa759ebab249096690d19a05652da701d3beeca64beca31409629cc0630488
